@@ -1,0 +1,31 @@
+service: lambdas-aws
+frameworkVersion: '4'
+
+provider:
+  name: aws
+  runtime: nodejs20.x
+  region: us-east-1
+
+# Esto asegura que la llave privada suba a tu entorno seguro de AWS, 
+# pero gracias a tu .gitignore, NO se subirá a tu repositorio de GitHub.
+package:
+  patterns:
+    - '!.kiro/**'
+    - '!.git/**'
+    - 'public.pem'
+    - 'private.pem'
+
+functions:
+  joseEncryptor:
+    handler: jose-encryptor/index.handler
+    events:
+      - httpApi:
+          path: /encrypt
+          method: post
+
+  joseDecryptor:
+    handler: jose-decryptor/index.handler
+    events:
+      - httpApi:
+          path: /decrypt
+          method: post

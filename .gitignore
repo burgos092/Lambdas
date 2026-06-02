@@ -1,0 +1,7 @@
+cat <<EOF > .gitignore
+node_modules/
+.serverless/
+.aws/
+.env
+*.pem
+EOF

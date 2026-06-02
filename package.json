@@ -1,0 +1,26 @@
+{
+  "name": "lambdas-aws",
+  "version": "1.0.0",
+  "description": "Lambdas de encriptación y desencriptación JWE",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "jwe",
+    "jose"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.4.2",
+    "serverless": "^4.37.0"
+  },
+  "dependencies": {
+    "jose": "4.15.5"
+  }
+}

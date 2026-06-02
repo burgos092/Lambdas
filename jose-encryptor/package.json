@@ -1,0 +1,30 @@
+{
+  "name": "jose-encryptor",
+  "version": "1.0.0",
+  "description": "AWS Lambda function that encrypts JSON payloads into JWE tokens using the jose library",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --no-coverage",
+    "test:watch": "jest --watch --no-coverage",
+    "test:coverage": "jest --coverage --testPathIgnorePatterns=tests/request-parser.test.js"
+  },
+  "dependencies": {
+    "jose": "^5.0.0",
+    "@aws-sdk/client-secrets-manager": "^3.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "@types/aws-lambda": "^8.10.0",
+    "@types/node": "^20.0.0"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "jose",
+    "jwe",
+    "encryption",
+    "security"
+  ],
+  "author": "",
+  "license": "MIT"
+}
